@@ -7,8 +7,8 @@
     "email": "seb@serialseb.com"
   },
   "dependencies": {
-    "requirejs": "~2.0.6",
-    "underscore": "~1.3.3"
+    "requirejs": "~2.3.8",
+    "underscore": "~1.13.8"
   },
   "optionalDependencies": {
     "amdefine": "*"
